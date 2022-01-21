@@ -2,10 +2,10 @@
 
 let student1 = {
   KoranScore: 90,
-  englishScoer: 70
+  englishScoer: 70  //이렇게 표기하면 Student1이라는 변수에 KoreanScore라는 객체의 키를 통해 90이라는 객체를 끄집어 낼 수 있도록 해줌    
 };     
 
-//이렇게 표기하면 Student1이라는 변수에 KoreanScore라는 객체의 키를 통해 90이라는 객체를 끄집어 낼 수 있도록 해줌              
+          
  
 # 객체를 호출하는 법        
 
